@@ -1,3 +1,3 @@
-Welcome to the SQL wiki!
+Welcome to the SQL wiki! 👍 
 
-This wiki shows some **`awesome sql`** request !!!!!!!!!!!!!
+This wiki shows some **`awesome sql`** request !!!!!!!!!!!!! 🏆 
