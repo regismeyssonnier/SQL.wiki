@@ -4,7 +4,7 @@ The sql request calculates the **prime number** up to 1000.
 
 ## 2. How it woorks !!! 👍 
 
-This portion of code test if the variable i is a **prime number** with a complexity of O(sqrt(n)).
+This portion of code tests if the variable i is a **prime number** with a complexity of O(sqrt(n)).
 
 ```sql
 
